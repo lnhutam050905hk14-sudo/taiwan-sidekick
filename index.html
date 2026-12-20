@@ -2,26 +2,27 @@
 <html lang="zh-Hant">
 <head>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MK4SK5ZK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Ch08: SEO, Canonical URL, Open Graph & Schema.org -->
   <title>TAIWAN SIDEKICK | 越南新生抵台30天指南與創作者分享</title>
   <meta name="description" content="在台前30天生存手冊、居留證 (ARC)、台灣法規、緊急聯絡方式（教育部專線 0800-789-007、駐台北越南經濟文化辦事處）以及越南留學生 TikToker 的視角。" />
-  <link rel="canonical" href="https://YOUR-USERNAME.github.io/taiwan-sidekick/" />
+  <link rel="canonical" href="https://lnhutam050905hk14-sudo.github.io/taiwan-sidekick/" />
   <meta name="robots" content="index, follow" />
   <meta property="og:title" content="TAIWAN SIDEKICK — Vietnam–Taiwan Buddy" />
   <meta property="og:description" content="30-day survival guide, legal basics, emergency contacts & Vietnamese creator perspectives." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://YOUR-USERNAME.github.io/taiwan-sidekick/" />
+  <meta property="og:url" content="https://lnhutam050905hk14-sudo.github.io/taiwan-sidekick/" />
+  <meta property="og:image" content="https://lnhutam050905hk14-sudo.github.io/taiwan-sidekick/images/C02.jpg" />
 
   <!-- Ch01: Google Fonts & Font Awesome -->
-  <link rel="shortcut icon" href="./images/logo_dhs.jpg" type="image/x-icon">
+  <link rel="shortcut icon" href="./images/logo_dhs.jpg" type="image/x-icon" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -36,17 +37,17 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "TAIWAN SIDEKICK",
-    "url": "https://YOUR-USERNAME.github.io/taiwan-sidekick/"
+    "url": "https://lnhutam050905hk14-sudo.github.io/taiwan-sidekick/"
   }
   </script>
 
   <!-- Ch03: UI Color System (60-30-10 Variant) -->
   <style>
     :root {
-      --bg-60: #fbf9f5;       
-      --surface-30: #ffffff;  
-      --ink-main: #18181b;    
-      --accent-10: #b45309;   
+      --bg-60: #fbf9f5;
+      --surface-30: #ffffff;
+      --ink-main: #18181b;
+      --accent-10: #b45309;
       --accent-soft: #fef3c7;
       --line: #e4e4e7;
     }
@@ -56,6 +57,15 @@
       background-color: var(--bg-60);
       color: var(--ink-main);
       scroll-behavior: smooth;
+    }
+
+    header.sticky-top {
+      z-index: 1030;
+    }
+
+    section[id],
+    footer[id] {
+      scroll-margin-top: 84px;
     }
 
     .navbar {
@@ -209,35 +219,41 @@
             投稿疑問 / 申請互助
           </button>
         </div>
-<div class="hero-collage mx-auto" style="max-width: 1040px;">
- <img src="./images/C02.jpg" class="w-100" alt="Vietnamese and international university students in Taiwan campus corridor" />
-</div>
+
+        <div class="hero-collage mx-auto" style="max-width: 1040px;">
+          <img
+            src="./images/C02.jpg"
+            data-fallback="https://cdn.jsdelivr.net/gh/lnhutam050905hk14-sudo/taiwan-sidekick@main/images/C02.jpg"
+            class="w-100"
+            alt="Vietnamese and international university students in Taiwan campus corridor"
+          />
         </div>
       </div>
     </section>
+
     <!-- TRUST METRICS BAR (Ch03: 可信度) -->
-<section class="py-4 bg-white border-bottom">
-  <div class="container">
-    <div class="row text-center g-3">
-      <div class="col-6 col-md-3">
-        <div class="h3 fw-extrabold mb-0" style="color: var(--accent-10);">30+</div>
-        <small class="text-secondary" data-i18n="stat1">抵台關鍵檢查項目</small>
+    <section class="py-4 bg-white border-bottom">
+      <div class="container">
+        <div class="row text-center g-3">
+          <div class="col-6 col-md-3">
+            <div class="h3 fw-extrabold mb-0" style="color: var(--accent-10);">30+</div>
+            <small class="text-secondary" data-i18n="stat1">抵台關鍵檢查項目</small>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="h3 fw-extrabold mb-0" style="color: var(--accent-10);">4</div>
+            <small class="text-secondary" data-i18n="stat2">階段式生存路線圖</small>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="h3 fw-extrabold mb-0" style="color: var(--accent-10);">24/7</div>
+            <small class="text-secondary" data-i18n="stat3">官方與緊急諮詢專線</small>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="h3 fw-extrabold mb-0" style="color: var(--accent-10);">100%</div>
+            <small class="text-secondary" data-i18n="stat4">免費學生互助資源</small>
+          </div>
+        </div>
       </div>
-      <div class="col-6 col-md-3">
-        <div class="h3 fw-extrabold mb-0" style="color: var(--accent-10);">4</div>
-        <small class="text-secondary" data-i18n="stat2">階段式生存路線圖</small>
-      </div>
-      <div class="col-6 col-md-3">
-        <div class="h3 fw-extrabold mb-0" style="color: var(--accent-10);">24/7</div>
-        <small class="text-secondary" data-i18n="stat3">官方與緊急諮詢專線</small>
-      </div>
-      <div class="col-6 col-md-3">
-        <div class="h3 fw-extrabold mb-0" style="color: var(--accent-10);">100%</div>
-        <small class="text-secondary" data-i18n="stat4">免費學生互助資源</small>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
     <!-- 30 天快速查核 UX Filter-->
     <section id="roadmap" class="py-5">
@@ -386,7 +402,12 @@
         <div class="row g-4">
           <div class="col-md-6 creator-item" data-topic="life">
             <div class="ui-card overflow-hidden h-100 d-flex flex-column">
-             <img src="./images/C03.jpg" class="w-100 creator-img" alt="TikTok creator Tu Quyen (@tuquyen.j)" />
+              <img
+                src="./images/C03.jpg"
+                data-fallback="https://cdn.jsdelivr.net/gh/lnhutam050905hk14-sudo/taiwan-sidekick@main/images/C03.jpg"
+                class="w-100 creator-img"
+                alt="TikTok creator Tu Quyen (@tuquyen.j)"
+              />
               <div class="p-4 flex-grow-1 d-flex flex-column">
                 <div class="d-flex justify-content-between align-items-center mb-2">
                   <span class="badge badge-amber rounded-pill">@tuquyen.j</span>
@@ -403,7 +424,12 @@
 
           <div class="col-md-6 creator-item" data-topic="campus">
             <div class="ui-card overflow-hidden h-100 d-flex flex-column">
-             <img src="./images/C01.jpg" class="w-100 creator-img" alt="TikTok creator Chris Dang Khoa (@chrisdangkhoa)" />
+              <img
+                src="./images/C01.jpg"
+                data-fallback="https://cdn.jsdelivr.net/gh/lnhutam050905hk14-sudo/taiwan-sidekick@main/images/C01.jpg"
+                class="w-100 creator-img"
+                alt="TikTok creator Chris Dang Khoa (@chrisdangkhoa)"
+              />
               <div class="p-4 flex-grow-1 d-flex flex-column">
                 <div class="d-flex justify-content-between align-items-center mb-2">
                   <span class="badge badge-amber rounded-pill">@chrisdangkhoa</span>
@@ -537,6 +563,16 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
+    // Fallback sang jsDelivr nếu ảnh tương đối trên GitHub Pages bị lỗi (mỗi ảnh chỉ thử 1 lần)
+    document.querySelectorAll('img[data-fallback]').forEach((img) => {
+      img.addEventListener('error', () => {
+        if (!img.dataset.fallbackApplied) {
+          img.dataset.fallbackApplied = '1';
+          img.src = img.dataset.fallback;
+        }
+      });
+    });
+
     const dict = {
       zh: {
         title: 'TAIWAN SIDEKICK | 越南新生抵台30天指南與創作者分享',
